@@ -23,12 +23,26 @@ I am developing practical skills in Python, data analytics and machine learning 
 
 ## 🛠️ Technical Skills
 
-- **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
-- **Visualisation:** Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn, Logistic Regression
-- **Tools:** VS Code, Git, GitHub
-- **Financial Knowledge:** Financial Management, Investment Analysis, Risk Assessment
+## 🛠️ Technical Skills
+
+### Programming Language
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### Data Analysis
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+### Data Visualisation
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+
+### Machine Learning
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+### Development Tools
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📂 Featured Projects
 
